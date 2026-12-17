@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.uv-cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook exports and temporary files
+*.html
+*.nbconvert.ipynb
+*.tmp
+~$*
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime and scratch files
+/.jupyter_runtime/
+/tmp/
+
+# Reproducible lecture plots and teaching outputs
+/figures/
+/teaching/*_outputs/
+/teaching/*_checkpoints/
+/teaching/*_archive/
+/teaching/*_contact_sheet.*
+/teaching/*_figure_manifest.csv
+/teaching/*_task_manifest.csv
+/teaching/*_schedule.csv
+/teaching/*_supplemental_placements.csv
+/teaching/*_protected_hashes.json
+/teaching/*_preflight_hashes.json
+/teaching/*_validation_results.json
+/teaching/*_validation_summary.json
+/output/
+.env
